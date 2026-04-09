@@ -13,8 +13,9 @@ def check_api_key():
     
     if not key:
         print("❌ 未配置 AMAP_API_KEY")
-        print("\n请在 ~/.hermes/.env 中添加：")
-        print("  AMAP_API_KEY=你的高德Web服务API_Key")
+        print("\n请配置环境变量：")
+        print("  export AMAP_API_KEY=你的高德Web服务API_Key")
+        print("\n或根据你使用的 Agent 配置（如 Hermes 在 ~/.hermes/.env）")
         print("\n申请地址: https://console.amap.com/dev/key/app")
         return False
     

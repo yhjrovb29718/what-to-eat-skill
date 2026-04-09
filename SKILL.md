@@ -38,8 +38,8 @@ amap_key = os.getenv("AMAP_API_KEY", "").strip()
 5. 点击「添加Key」，服务平台选择「Web服务」
 6. 复制生成的 Key
 
-7. 在 ~/.hermes/.env 文件中添加：
-   AMAP_API_KEY=你刚才复制的Key
+7. 将 Key 配置为环境变量：
+   AMAP_API_KEY=***
 
 8. 配置完成后，重新告诉我"今天吃什么"即可！
 
